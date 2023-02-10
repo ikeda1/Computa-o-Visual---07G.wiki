@@ -1,1 +1,2 @@
-Welcome to the Computa-o-Visual---07G wiki!
+Grupo:
+Pedro Henrique Ikeda - 32016344
