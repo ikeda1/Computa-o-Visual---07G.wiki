@@ -15,6 +15,8 @@ Fonte:
 
 ## Visão Computacional
 
+Fonte:
+
 ## Processamento de Imagem
 O uso processamento de imagem na área da medicina começou a surgir por volta da década de 70, quando apareceram os primeiros sistemas diagnósticos por imagem. Seu uso tem proporcionado ao especialista um ambiente de processamento e visualização que permite auxiliar na detecção e estudo de diversas patologias. Dentre os principais dispositivos utilizados atualmente temos o raio x, ultrassom, ressonância, tomografia e medicina nuclear.
 
