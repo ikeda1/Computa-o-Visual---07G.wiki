@@ -1,7 +1,11 @@
 # Atividade Proposta
+Agora que temos uma ideia do que é Computação Visual, faça uma pesquisa sobre aplicações de Computação Visual e, a partir do que você pesquisou, escolha pelo menos um exemplo de cada subárea (Computação Gráfica, Visão Computacional, Processamento de Imagens) que você gostou ou que chamou a sua atenção.
+
+Descreva cada aplicação entre 2-5 parágrafos. Em seguida, explique porque você escolheu a aplicação e inclua as referências usadas (livros, links de artigos, vídeos, etc.).
 # Resolução
 ### Computação Gráfica
 A computação gráfica é muito aplicada na área militar, principalmente americana, possibilitando treinamentos, simulando cenários de áreas em conflito entre outras aplicações. O uso de simuladores de vôo, naval e automobilísticos permitem que o piloto se torne familiar com o veículo antes de usá-lo em campo, assim como também permite a prática de procedimentos de emergência em situações de perigo, que seriam inviáveis para se praticar em condições normais devido ao perigo. Além disso, a computação gráfica tem ampla utilização em aplicações militares aéreas e para reconhecimento de terreno utilizando sistema de informação geográfico (GIS).
+O que me chama a atenção dessas aplicações é que após serem desenvolvidas para uso militar, muitas dessas tecnologias são adaptadas e disponibilizadas para uso comum, melhorando a qualidade de vida ou então proporcionando formas de lazer.
 
 Fonte:
 * https://www.esri.com/en-us/what-is-gis/overview
