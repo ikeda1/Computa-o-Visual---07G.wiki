@@ -22,9 +22,9 @@ A tecnologia de reconhecimento facial é usada tanto em nível pessoal quanto em
 Eu escolhi essa aplicação pois hoje em dia, é usado essa técnica para muitas aplicações e cada vez mais será usado, pois aperfeiçoando iss cada vez mais, é uma das melhores maneiras de promover segurança com as informações da pessoa e até para proteger coisas físicas, cofres, prédios etc..
 
 Fonte:
-[https://www.engenhariahibrida.com.br/post/o-que-e-visao-computacional-10-principais-aplicacoes]
-[https://aws.amazon.com/pt/what-is/facial-recognition/]
-[https://www.advogatech.com.br/blog/@HenriqueDantas/10-ideias-de-inteligencia-artificial-para-um-melhor-brasil-em-2019-fg0syal]
+* https://www.engenhariahibrida.com.br/post/o-que-e-visao-computacional-10-principais-aplicacoes
+* https://aws.amazon.com/pt/what-is/facial-recognition/
+* https://www.advogatech.com.br/blog/@HenriqueDantas/10-ideias-de-inteligencia-artificial-para-um-melhor-brasil-em-2019-fg0syal
 
 ## Processamento de Imagem
 O uso processamento de imagem na área da medicina começou a surgir por volta da década de 70, quando apareceram os primeiros sistemas diagnósticos por imagem. Seu uso tem proporcionado ao especialista um ambiente de processamento e visualização que permite auxiliar na detecção e estudo de diversas patologias. Dentre os principais dispositivos utilizados atualmente temos o raio x, ultrassom, ressonância, tomografia e medicina nuclear.
