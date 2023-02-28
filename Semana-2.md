@@ -15,7 +15,16 @@ Fonte:
 
 ## Visão Computacional
 
+Visão computacional é uma área da ciência da computação e da Inteligência Artificial que utiliza técnicas para analisar e extrair informações de imagens e/ou vídeos, a fim de simular a visão humana. Com o uso de técnicas de processamento de imagens, filtros e detecção de altas frequências em sinais, as primeiras abordagens foram desenvolvidas para imitar a capacidade de detecção de bordas e formas dos seres humanos. Com o advento do Machine Learning e da feature engineering, os sistemas informatizados foram aperfeiçoados. Hoje, a combinação de redes neurais artificiais e um grande volume de dados tem impulsionado significativamente a visão computacional, possibilitando sua utilização em diversas aplicações, desde a detecção de doenças até a condução de carros autônomos.
+
+A tecnologia de reconhecimento facial é usada tanto em nível pessoal quanto em segurança pública para identificar rostos em locais públicos. O sistema usa algoritmos de visão computacional que detectam e capturam imagens dos rostos das pessoas, que são enviadas para o sistema central para análise. O reconhecimento facial é mais rápido e eficiente do que outras tecnologias biométricas, como impressão digital ou de retina, e é mais preciso do que outras formas de identificação, como números de celular ou endereços de e-mail. A tecnologia é compatível com a maioria dos softwares de segurança e funciona em três etapas: detecção, análise e reconhecimento, que incluem a leitura da geometria do rosto e a criação de uma impressão facial única para cada pessoa. O reconhecimento facial pode ser usado para identificar uma pessoa comparando rostos em duas ou mais imagens.
+
+Eu escolhi essa aplicação pois hoje em dia, é usado essa técnica para muitas aplicações e cada vez mais será usado, pois aperfeiçoando iss cada vez mais, é uma das melhores maneiras de promover segurança com as informações da pessoa e até para proteger coisas físicas, cofres, prédios etc..
+
 Fonte:
+[https://www.engenhariahibrida.com.br/post/o-que-e-visao-computacional-10-principais-aplicacoes]
+[https://aws.amazon.com/pt/what-is/facial-recognition/]
+[https://www.advogatech.com.br/blog/@HenriqueDantas/10-ideias-de-inteligencia-artificial-para-um-melhor-brasil-em-2019-fg0syal]
 
 ## Processamento de Imagem
 O uso processamento de imagem na área da medicina começou a surgir por volta da década de 70, quando apareceram os primeiros sistemas diagnósticos por imagem. Seu uso tem proporcionado ao especialista um ambiente de processamento e visualização que permite auxiliar na detecção e estudo de diversas patologias. Dentre os principais dispositivos utilizados atualmente temos o raio x, ultrassom, ressonância, tomografia e medicina nuclear.
