@@ -26,4 +26,4 @@ Exemplo de aplicação do filtro de suavização em detecção de placas de veí
 
 Referência:
 
-Araújo, F. A. D., Oliveira, G. M. D., & de Albuquerque, V. H. C. (2016). A robust license plate detection algorithm based on fuzzy logic for Brazilian vehicles. Journal of Electronic Imaging, 25(2), 023009. https://doi.org/10.1117/1.JEI.25.2.023009
+https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5451298
