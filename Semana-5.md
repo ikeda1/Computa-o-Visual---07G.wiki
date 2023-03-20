@@ -16,10 +16,11 @@ Uma solução para esse problema é aplicar uma sequência de etapas de pré-pro
 
 Um exemplo de trabalho que usa o filtro de suavização é o artigo "A robust license plate detection algorithm based on fuzzy logic for Brazilian vehicles" de Araújo et al. (2016), que propõe um algoritmo para detecção de placas de veículos brasileiros. O algoritmo consiste em quatro etapas principais: segmentação de cor, suavização, binarização e detecção de bordas. Na etapa de suavização, é usado um filtro de suavização Gaussiano para reduzir o ruído da imagem e melhorar a detecção de bordas.
 
-![image](https://user-images.githubusercontent.com/53943197/226229624-354d1d1e-df7c-48de-a1a0-34c082faad96.png)
+![image](https://user-images.githubusercontent.com/53943197/226484659-1eec57a9-cb53-46b8-8044-c75a493e029f.png)
 
 
-A figura abaixo mostra a imagem original de uma placa de veículo (a), a imagem após a etapa de suavização (b) e a imagem após a etapa de binarização (c). A etapa de suavização ajuda a remover o ruído da imagem e destacar os caracteres, o que facilita a etapa de binarização.
+
+As figuras acima mostram as etapas do processo desde o começo, passando pela aplicação do filtro e depois a sua imagem final. 
 
 Exemplo de aplicação do filtro de suavização em detecção de placas de veículos
 
