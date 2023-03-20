@@ -1,3 +1,15 @@
+Atividade Proposta:
+
+Faça uma pesquisa em livros, artigos científicos e materiais de eventos de Computação Gráfica e Visão Computacional e procure pelo menos um trabalho em que as pessoas usaram o filtro de suavização (blur) como uma das etapas para resolver um problema nas áreas de Computação Gráfica ou Visão Computacional.
+
+Descreva o problema, a solução do problema e como o uso do filtro de suavização ajudou na solução. Procure incluir imagens que mostram o processo durante a solução do problema.
+
+Não se esqueça de incluir as referências na pesquisa.
+
+Publique o resultado dessa atividade no seu blog.
+
+
+
 Um exemplo de aplicação do filtro de suavização (blur) na área de Visão Computacional é na detecção e reconhecimento de caracteres em imagens de placas de veículos. O problema consiste em extrair os caracteres das imagens das placas de veículos capturadas por câmeras instaladas em ruas e rodovias. O desafio é que as imagens podem ter baixa qualidade devido a vários fatores, como distorções, iluminação, sombras e movimento do veículo. Além disso, os caracteres podem estar distorcidos ou obscurecidos devido a esses fatores.
 
 Uma solução para esse problema é aplicar uma sequência de etapas de pré-processamento de imagem para melhorar a qualidade da imagem e destacar os caracteres. Uma dessas etapas é a suavização (blur) da imagem, que ajuda a reduzir o ruído e os artefatos da imagem. O filtro de suavização é aplicado em várias direções para reduzir a sensibilidade a bordas e melhorar a detecção de bordas e contornos dos caracteres.
