@@ -29,5 +29,7 @@ Exemplo de aplicação do filtro de suavização em detecção de placas de veí
 Referências:
 
 file:///C:/Users/DELL/Downloads/AutomaticBrazilianMercosur_Ribeiro_2019.pdf
+
 https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5451298
+
 https://arxiv.org/ftp/arxiv/papers/1910/1910.01853.pdf
