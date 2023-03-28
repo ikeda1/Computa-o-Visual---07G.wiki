@@ -58,6 +58,12 @@ Resultado:
 
 ## 2. Histograma de imagem cinza
 
+
+Usamos os valores do array da imagem cinza para definir os valores que serão usados no histograma. 
+O eixo X representa a intensidade que pode variar de 0 a 255, enquanto o eixo y representa a quantidade de ocorrências dessa intensidade.
+
+
+
 Imagem original
 
 ![image](https://user-images.githubusercontent.com/64491246/228387849-42ca1fc5-6522-41dc-86ce-d50c2c1317ae.png)
@@ -94,6 +100,10 @@ Fonte:
 https://danielmuellerkomorowska.com/2020/06/17/analyzing-image-histograms-with-scikit-image/
 
 ## 3. Histograma de imagem colorida RGB
+
+
+Semelhante ao anterior, para imagens coloridas nós separamos os 3 canais de cores do RGB para criar 3 planos diferentes do histograma, um para cada canal. 
+
 
 Imagem original
 
