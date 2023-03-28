@@ -90,6 +90,9 @@ Resultado
 
 ![image](https://user-images.githubusercontent.com/64491246/228387964-7eb4349f-0729-41ec-863e-5ff8468568a8.png)
 
+Fonte:
+https://danielmuellerkomorowska.com/2020/06/17/analyzing-image-histograms-with-scikit-image/
+
 ## 3. Histograma de imagem colorida RGB
 
 Imagem original
@@ -130,3 +133,8 @@ plt.show()
 Resultado:
 
 ![image](https://user-images.githubusercontent.com/64491246/228388179-20b9acd2-6af2-499a-82af-ea765c52999f.png)
+
+
+Fonte:
+https://danielmuellerkomorowska.com/2020/06/17/analyzing-image-histograms-with-scikit-image/
+
