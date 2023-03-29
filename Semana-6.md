@@ -148,3 +148,112 @@ Resultado:
 Fonte:
 https://danielmuellerkomorowska.com/2020/06/17/analyzing-image-histograms-with-scikit-image/
 
+
+## 4. Equalização de histograma
+
+A equalização de histograma é uma técnica de processamento de imagem que melhora o contraste em uma imagem, redistribuindo os valores de intensidade dos pixels. A biblioteca scikit-image fornece a função "equalize_hist" para realizar essa tarefa.
+
+Exemplo de código:
+
+```
+import matplotlib.pyplot as plt
+from skimage import io, exposure
+
+# carregar a imagem
+img = io.imread('imagem.jpg')
+
+# equalizar o histograma da imagem
+img_eq = exposure.equalize_hist(img)
+
+# mostrar a imagem original e a imagem equalizada
+fig, (ax1, ax2) = plt.subplots(ncols=2, figsize=(10, 5))
+ax1.imshow(img, cmap=plt.cm.gray)
+ax1.set_title('Imagem Original')
+ax2.imshow(img_eq, cmap=plt.cm.gray)
+ax2.set_title('Imagem Equalizada')
+
+plt.show()
+
+```
+Resultado:
+
+![image](https://user-images.githubusercontent.com/53943197/228397241-c98be703-3383-4013-8de9-69bd74a371c8.png)
+
+Fonte:
+
+https://medium.com/data-hackers/equaliza%C3%A7%C3%A3o-de-histograma-em-python-378830368d60
+
+## 5. Detecção, analisando o histograma, se a foto está subexposta ou está superexposta
+
+Exemplo de código:
+
+```
+import matplotlib.pyplot as plt
+from skimage import io, exposure
+
+# carregar a imagem
+img = io.imread('imagem.jpg')
+
+# calcular o histograma da imagem
+hist, bins = exposure.histogram(img)
+
+# mostrar o histograma da imagem
+plt.bar(bins, hist)
+plt.title('Histograma da Imagem')
+plt.show()
+
+# verificar se a imagem está subexposta ou superexposta
+if hist[0] > hist[-1]:
+    print('A imagem está subexposta.')
+elif hist[0] < hist[-1]:
+    print('A imagem está superexposta.')
+else:
+    print('A imagem tem exposição adequada.')
+
+```
+
+Imagem resultante:
+
+![image](https://user-images.githubusercontent.com/53943197/228397771-83491479-d99d-4860-a510-3bbd446bc806.png)
+
+A imagem está subexposta.
+
+Fonte:
+
+https://fotografiamais.com.br/histograma-na-fotografia
+
+## 6. Detecção, através da analise de histograma, se está com baixo contraste ou alto contraste
+
+Código:
+
+```
+
+import matplotlib.pyplot as plt
+from skimage import io, exposure
+
+# carregar a imagem
+img = io.imread('imagem.jpg')
+
+# calcular o histograma da imagem
+hist, bins = exposure.histogram(img)
+
+# mostrar o histograma da imagem
+plt.bar(bins, hist, width=1)
+plt.title('Histograma da Imagem')
+plt.show()
+
+# verificar se a imagem tem baixo contraste ou alto contraste
+if hist.std() < 0.1 * hist.mean():
+    print('A imagem tem baixo contraste.')
+else:
+    print('A imagem tem alto contraste.')
+
+```
+
+Imagem resultante:
+
+![image](https://user-images.githubusercontent.com/53943197/228398147-4ffba1b9-7760-4ba2-894f-5dc5c36ef08e.png)
+
+A imagem tem alto contraste.
+
+Fonte:
