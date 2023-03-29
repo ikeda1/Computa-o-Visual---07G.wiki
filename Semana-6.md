@@ -185,6 +185,8 @@ https://medium.com/data-hackers/equaliza%C3%A7%C3%A3o-de-histograma-em-python-37
 
 ## 5. Detecção, analisando o histograma, se a foto está subexposta ou está superexposta
 
+A subexposição e superexposição ocorrem quando a imagem é capturada com pouca ou muita luz, respectivamente. Uma maneira de detectar esses problemas é analisando o histograma da imagem. Se a maioria dos pixels estiver concentrada nas regiões mais escuras da imagem, a imagem pode estar subexposta. Por outro lado, se a maioria dos pixels estiver concentrada nas regiões mais claras da imagem, a imagem pode estar superexposta.
+
 Exemplo de código:
 
 ```
@@ -224,6 +226,8 @@ https://fotografiamais.com.br/histograma-na-fotografia
 
 ## 6. Detecção, através da analise de histograma, se está com baixo contraste ou alto contraste
 
+O contraste em uma imagem é a diferença entre as regiões mais claras e mais escuras da imagem. Uma maneira de detectar baixo contraste é verificar se o histograma da imagem está concentrado em uma região estreita, indicando que a imagem tem pouca variação de intensidade. Por outro lado, um histograma espalhado indica que a imagem tem alto contraste.
+
 Código:
 
 ```
@@ -257,3 +261,5 @@ Imagem resultante:
 A imagem tem alto contraste.
 
 Fonte:
+
+https://www.cambridgeincolour.com/pt-br/tutoriais/histograms1.htm
