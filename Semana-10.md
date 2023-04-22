@@ -1,5 +1,5 @@
 # Observação
-Notebook com os códigos disponíveis [aqui](https://github.com/ikeda1/Computa-o-Visual---07G/blob/main/semana_10.zip)
+Notebook com os códigos e imagem usada disponíveis [aqui](https://github.com/ikeda1/Computa-o-Visual---07G/blob/main/semana_10.zip)
 
 A detecção de bordas é um processo importante em visão computacional e pode ser realizada utilizando diversos operadores de gradiente, tais como Roberts, Prewitt e Sobel. Esses operadores são utilizados para realçar as variações abruptas de intensidade em uma imagem, que correspondem às bordas. Nesta pesquisa, será apresentado como é possível aplicar esses operadores em imagens utilizando a linguagem Python.
 
