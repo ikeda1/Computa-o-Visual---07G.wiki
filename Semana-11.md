@@ -89,3 +89,9 @@ def main():
         vulkan.cmd_bind_pipeline(device, image_index, pipeline)
         vulkan.cmd_draw(device, image_index,
 
+REFERENCIAS:
+
+https://www.opengl.org/
+
+https://www.vulkan.org/
+
