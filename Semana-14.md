@@ -18,4 +18,5 @@ A função mul(tex1, tex2) da linguagem de shader HLSL faz a multiplicação de 
 
 # Fontes
 https://learn.microsoft.com/pt-br/windows/win32/direct3dhlsl/dx-graphics-hlsl-mul
+
 https://learn.microsoft.com/pt-br/windows/win32/direct3dhlsl/dx-graphics-hlsl-operators
